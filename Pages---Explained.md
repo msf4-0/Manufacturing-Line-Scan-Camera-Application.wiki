@@ -4,7 +4,7 @@
 
 ## Calculator Page
 * Should Object Speed, Working Distance, or Exposure Time is unknown, this page will ask the user to fill in the other two known parameters (e.g., To calculate the required object speed, the user will need to provide the value of working distance and exposure time).
-* Link to the detailed calculation can be found [here]()
+* Link to the detailed calculation can be found [here](https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/documents/parameters_calculation.pdf)
 
 ## Parameters Adjustment Page
 * By default, below are the values for each parameter:
