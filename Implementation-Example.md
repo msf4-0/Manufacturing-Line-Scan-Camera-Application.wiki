@@ -7,7 +7,7 @@ As the proof of concept of the project, the author has implemented the system in
 
 (The trained model can be found [here](https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/tree/main/resources/trainedModel) & the dataset can be found [here](https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/tree/main/resources/dataset))
 
-Setup step:
+Setup steps:
 * Deploy the trained model in IVIS
 * Select MQTT as the main image source
 * Output the desired sensor within the production line using MQTT
