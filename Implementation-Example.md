@@ -5,5 +5,5 @@ As the proof of concept of the project, the author has implemented the system in
 * Epochs: 15
 * Optimizer: Adam
 
-(The trained model can be found [here]())
+(The trained model can be found [here](https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/tree/main/resources/trainedModel) & the dataset can be found [here](https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/tree/main/resources/dataset))
 
