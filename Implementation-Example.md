@@ -11,7 +11,7 @@ Setup step:
 * Deploy the trained model in IVIS
 * Select MQTT as the main image source
 * Output the desired sensor within the production line using MQTT
-* Initialize the MQTT broker using Node-Red
+* Initialize the MQTT broker using Node-Red (flow used in this implementation can be found [here](https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/tree/main/node-RED))
 * Run camGUI.py, connect to the camera, and deploy
 
 The result would look like the following:
