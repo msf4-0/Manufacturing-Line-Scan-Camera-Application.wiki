@@ -16,8 +16,8 @@ Setup step:
 
 The result would look like the following:
 <br />
-<img src="https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/images/goodCardPrediction.png" width=30% height=30% />
+<img src="https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/images/goodCardPrediction.png" width=50% height=50% />
 <br />
-<img src="https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/images/badCardPrediction.png" width=30% height=30% />
+<img src="https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/images/badCardPrediction.png" width=50% height=50% />
 <br />
-<img src="https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/images/noEngravingPrediction.png" width=30% height=30% />
+<img src="https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/images/noEngravingPrediction.png" width=50% height=50% />
