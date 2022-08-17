@@ -7,3 +7,17 @@ As the proof of concept of the project, the author has implemented the system in
 
 (The trained model can be found [here](https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/tree/main/resources/trainedModel) & the dataset can be found [here](https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/tree/main/resources/dataset))
 
+Setup step:
+* Deploy the trained model in IVIS
+* Select MQTT as the main image source
+* Output the desired sensor within the production line using MQTT
+* Initialize the MQTT broker using Node-Red
+* Run camGUI.py, connect to the camera, and deploy
+
+The result would look like the following:
+<br />
+<img src="https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/images/goodCardPrediction.png" width=30% height=30% />
+<br />
+<img src="https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/images/badCardPrediction.png" width=30% height=30% />
+<br />
+<img src="https://github.com/msf4-0/Manufacturing-Line-Scan-Camera-Application/blob/main/resources/images/noEngravingPrediction.png" width=30% height=30% />
