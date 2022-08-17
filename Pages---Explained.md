@@ -14,8 +14,8 @@
   3. Black level = 50
   4. Gain = 2047
   5. Center X = True
-  6. Height = 3000 pixels
-  7. Width = 7743 pixels
+  6. Height = 8000 pixels
+  7. Width = 8000 pixels
   8. Camera trigger delay = 2.3 seconds
   9. Image thresholding = Yes
   10. Image threshold value = 110
