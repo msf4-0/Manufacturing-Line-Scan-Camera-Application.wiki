@@ -1,0 +1,2 @@
+1. To download the necessary driver for the camera, download the Pylon 7.1.0 Camera Software provided in this [link]()
+2. Download the pypylon library using anaconda (recommended to be installed in the same environment as IVIS)
